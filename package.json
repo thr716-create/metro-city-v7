@@ -1,0 +1,12 @@
+{
+  "name": "metro-city-v7",
+  "version": "7.0.0",
+  "private": true,
+  "description": "METRO CITY browser open world prototype",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
